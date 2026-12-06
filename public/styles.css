@@ -1,0 +1,64 @@
+:root{--paper:#F2F0EA;--ink:#2B2B2E;--pencil:#8A8A8C;--wood:#B9892F;--accent:#E8DC5A;--gutter:120px}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;color:var(--ink);font:17px/1.6 Nunito,system-ui,sans-serif;background:var(--paper) repeating-linear-gradient(transparent 0 39px,rgba(43,43,46,.07) 39px 40px)}
+h1,h2,h3,.tag,.band p,.hand,.rail span{font-family:'Patrick Hand',cursive;line-height:1.15}
+h1{font-size:clamp(2.8rem,8vw,5.4rem);margin:.2em 0}h2{font-size:clamp(2rem,5vw,3rem);margin:0 0 20px;text-align:center}h3{font-size:1.6rem;margin:0}
+a{color:inherit}:focus-visible{outline:3px solid #2F5FA8;outline-offset:3px}
+section:focus,header:focus{outline:none}
+img{max-width:100%;height:auto;display:block}
+#journey{position:relative}
+#world{position:absolute;left:0;top:0;width:100%;height:100%;pointer-events:none;z-index:3;overflow:hidden}
+#track,#track2,#ledge>path{fill:none;stroke:var(--ink);stroke-width:4;stroke-linecap:round;stroke-linejoin:round}
+#track2{stroke:var(--pencil);stroke-width:1.2;transform:translate(2px,6px)}
+main{display:flex;flex-direction:column}
+.section{display:flex;flex-direction:column;align-items:center;padding:60px var(--gutter);scroll-margin-top:10px}
+.hero{flex-direction:row;justify-content:center;gap:50px;min-height:100vh}
+.hero-copy{flex:0 1 480px}.hero-art{flex:0 1 380px;min-width:0;border:10px solid #fff;box-shadow:8px 10px 0 var(--wood);rotate:2deg}
+.tag{display:inline-block;background:var(--accent);padding:3px 12px;margin:0;font-size:1.1rem;color:var(--ink);text-shadow:0 0 5px #fff,0 0 5px #fff}
+.lead{font-size:1.25rem}
+.btn{display:inline-block;background:var(--ink);color:#fff;border:2px solid var(--ink);border-radius:14px 5px 16px 6px;padding:10px 22px;font:700 1rem Nunito,sans-serif;text-decoration:none;cursor:pointer;box-shadow:4px 4px 0 var(--accent);text-align:center}
+.band{height:420px;display:flex;justify-content:center;align-items:flex-start}
+.band.loop{height:520px}
+.band p{font-size:1.7rem;color:#55555a;margin:30px 0}
+.cards{display:flex;flex-wrap:wrap;justify-content:center;gap:30px;width:100%;max-width:1100px}
+.card,.offer{flex:0 1 310px;display:flex;flex-direction:column;background:#fff;border:2px solid var(--ink);border-radius:6px 18px 8px 16px;overflow:hidden;box-shadow:6px 7px 0 rgba(43,43,46,.18)}
+.card img{width:100%;aspect-ratio:4/5;object-fit:cover}
+.card-body,.offer{padding:18px;gap:8px}.card-body{display:flex;flex-direction:column}
+.card p,.offer p{margin:0}summary{cursor:pointer;text-decoration:underline}
+.offer{justify-content:space-between;flex-basis:260px}
+.note{margin-top:-10px}
+.cedi{height:340vh;position:relative}
+.stage{position:sticky;top:0;height:100vh;display:flex;flex-direction:column;align-items:center;justify-content:center;overflow:hidden;background:var(--paper);position:sticky;z-index:4;padding:16px 0}
+.stage h2{margin:0}.stage p{margin:4px 20px;text-align:center}
+.window{width:100%;overflow:hidden}
+.strip{display:flex;width:300%;will-change:transform}
+.strip figure{flex:0 0 33.3333%;margin:0;display:flex;flex-direction:column;align-items:center}
+.strip img{height:min(52vh,560px);width:auto;max-width:80vw;object-fit:cover;border:8px solid #fff;box-shadow:6px 8px 0 var(--wood)}
+figcaption{font:1.5rem 'Patrick Hand',cursive;margin-top:12px}
+#ledge{width:100%;height:130px;flex:none}
+.about{flex-direction:row;justify-content:center;gap:44px}
+.about img{flex:0 1 360px;min-width:0;border:10px solid #fff;box-shadow:-8px 10px 0 var(--wood);rotate:-2deg}
+.about div{flex:0 1 430px}.about h2{text-align:left}.hand{font-size:2.2rem}
+.finish{padding-bottom:90px}
+.flag{width:150px;height:48px;border:3px solid var(--ink);background:repeating-conic-gradient(var(--ink) 0 25%,#fff 0 50%) 0 0/24px 24px;margin-bottom:18px}
+form{display:flex;flex-direction:column;width:100%;max-width:520px;gap:6px;background:#fff;padding:26px;border:3px solid var(--ink);border-radius:8px 24px 10px 20px;box-shadow:8px 9px 0 var(--accent)}
+label{font-weight:700;margin-top:6px}
+input,select,textarea{font:inherit;padding:10px;border:2px solid var(--pencil);border-radius:8px;background:var(--paper);width:100%}
+form .btn{margin-top:12px}.status{margin:6px 0 0;font-weight:700}
+footer{background:var(--ink);color:var(--paper);display:flex;flex-direction:column;align-items:center;padding:50px 24px;text-align:center}
+footer ul{display:flex;flex-wrap:wrap;justify-content:center;gap:8px 22px;list-style:none;padding:0;max-width:800px}
+footer a{display:inline-block;padding:6px 2px}
+.skip{position:fixed;left:50px;top:-80px;background:#fff;padding:10px 16px;z-index:30;border:2px solid var(--ink)}.skip:focus{top:10px}
+.rail{position:fixed;left:6px;top:50%;translate:0 -50%;z-index:20}
+.rail ul{display:flex;flex-direction:column;gap:2px;list-style:none;margin:0;padding:6px 2px;background:rgba(255,255,255,.85);border:1.5px solid var(--ink);border-radius:20px}
+.rail a{display:flex;align-items:center;justify-content:center;width:24px;height:26px;position:relative;text-decoration:none}
+.rail a::before{content:'';width:9px;height:9px;border-radius:50%;border:1.5px solid var(--ink);background:#fff;transition:height .2s}
+.rail a[aria-current]::before{background:var(--accent);height:19px;border-radius:6px}
+.rail span{position:absolute;left:32px;white-space:nowrap;background:var(--ink);color:#fff;padding:3px 10px;border-radius:8px;opacity:0;pointer-events:none}
+.rail a:hover span,.rail a:focus-visible span{opacity:1}
+.motion{position:fixed;right:12px;bottom:12px;z-index:20;font:1rem 'Patrick Hand',cursive;background:#fff;border:2px solid var(--ink);border-radius:12px 4px 14px 5px;padding:6px 12px;cursor:pointer}
+body.still .cedi{height:auto}body.still .stage{position:static;height:auto}
+body.still .strip{width:100%;flex-wrap:wrap;justify-content:center;gap:24px;transform:none!important}
+body.still .strip figure{flex:0 1 300px}body.still .strip img{height:auto;width:100%}
+body.still .stage{padding:16px var(--gutter)}

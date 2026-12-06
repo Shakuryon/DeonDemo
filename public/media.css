@@ -1,0 +1,21 @@
+@media (max-width:992px){
+  :root{--gutter:76px}
+  .hero,.about{flex-direction:column;text-align:center}
+  .hero-copy,.about div{flex:none}.hero-art,.about img{flex:none;width:min(340px,100%)}
+  .about h2{text-align:center}
+}
+@media (max-width:576px){
+  :root{--gutter:58px}
+  footer{padding-left:44px;padding-right:30px}
+  body{font-size:16px}
+  .section{padding-top:44px;padding-bottom:44px}
+  .band{height:320px}.band.loop{height:400px}
+  .card,.offer{flex-basis:100%}
+  form{padding:16px}
+  .rail{left:2px}.rail a{width:20px}
+  .strip img{height:auto;width:72vw;max-height:50vh}
+}
+@media (prefers-reduced-motion:reduce){
+  html{scroll-behavior:auto}
+  *,*::before,*::after{animation:none!important;transition:none!important}
+}
